@@ -44,3 +44,7 @@ div.desc {
   display: table;
   clear: both;
 }
+
+.copyright {
+  font-size: 0.7rem;
+}
